@@ -1,0 +1,66 @@
+{
+  "categories": [
+    {
+      "id": "yum-cha",
+      "label": { "en": "Yum Cha", "zh": "点心" },
+      "kicker": { "en": "Dim Sum · Dawn Service", "zh": "朝茶点心" },
+      "note": { "en": "Served daily 5:00 – 6:30 PM. Wrappers made fresh each morning.", "zh": "每日 17:00–18:30。包皮每日新鲜现做。" },
+      "items": [
+        { "name": { "en": "Imperial Har Gow", "zh": "御膳虾饺" }, "description": { "en": "Translucent silk wrapper, sweet tiger prawn", "zh": "透薄皮，鲜甜虎虾" }, "price": "16" },
+        { "name": { "en": "Siu Mai", "zh": "烧卖" }, "description": { "en": "Open-topped, pork & shrimp, wheat-starch cap", "zh": "鲜肉虾仁，面皮包顶" }, "price": "15" },
+        { "name": { "en": "Xiao Long Bao", "zh": "小笼包" }, "description": { "en": "Broth-cradled pork dumplings, eighteen to the basket", "zh": "汤汁鲜肉，一笼十八只" }, "price": "17" },
+        { "name": { "en": "Char Siu Bao", "zh": "叉烧包" }, "description": { "en": "Fluffy steamed bun, sweet barbecued pork", "zh": "松软馒头，甜蜜叉烧" }, "price": "14" },
+        { "name": { "en": "Naihuang Bao", "zh": "奶黄包" }, "description": { "en": "Steamed bun, silky egg-custard heart", "zh": "馒头，流心鲜奶黄" }, "price": "14" },
+        { "name": { "en": "Cheung Fun", "zh": "肠粉" }, "description": { "en": "Silky rice rolls, soy & fermented bean", "zh": "柔滑米卷，酱油腐乳" }, "price": "15" },
+        { "name": { "en": "Turnip Cake", "zh": "萝卜糕" }, "description": { "en": "Pan-fried radish & rice, dried shrimp", "zh": "萝卜米糕，干虾煎香" }, "price": "14" },
+        { "name": { "en": "Peking Pancake Roll", "zh": "京味春卷" }, "description": { "en": "Scallion pancake, egg, cucumber, thin sliced pork", "zh": "葱油饼，卷蛋黄瓜薄肉片" }, "price": "15" }
+      ]
+    },
+    {
+      "id": "dinner",
+      "label": { "en": "Dinner", "zh": "正餐" },
+      "kicker": { "en": "Cantonese · Northern · Sichuan", "zh": "粤 · 京 · 川" },
+      "note": { "en": "A considered a la carte. Or ask the chef for the seasonal tasting.", "zh": "精选点餐；亦可预约时令料理。" },
+      "items": [
+        { "name": { "en": "Wok-Charred Peking Duck", "zh": "烈焰北京烤鸭" }, "description": { "en": "Whole bird, pancake, hoisin, scallion", "zh": "整鸭，酥饼，蚝油，青葱" }, "price": "68" },
+        { "name": { "en": "Braised Cantonese Hairy Crab", "zh": "清蒸粤式大闸蟹" }, "description": { "en": "Whole hairy crab, fermented black bean", "zh": "整蟹，豆豉" }, "price": "78" },
+        { "name": { "en": "Salt & Pepper Squid", "zh": "椒盐鱿鱼" }, "description": { "en": "Crisp-seared, sweet chili", "zh": "炸香椒盐，鲜辣汁" }, "price": "32" },
+        { "name": { "en": "Mapo Tofu, Ember Style", "zh": "麻辣鲜烫麻婆豆腐" }, "description": { "en": "Silken tofu, numbing pepper, chili broth", "zh": "嫩豆腐，麻辣，辣汁" }, "price": "28" },
+        { "name": { "en": "Braised BBQ Pork Belly", "zh": "梅菜扣肉" }, "description": { "en": "Five-spice pork, pickled mustard greens", "zh": "五香肉，梅干菜" }, "price": "34" },
+        { "name": { "en": "Dan Dan Noodles", "zh": "担担面" }, "description": { "en": "Sesame-paste, numbing, minced pork, scallion", "zh": "芝麻酱，麻辣，肉末，青葱" }, "price": "24" },
+        { "name": { "en": "Sweet & Sour Pork", "zh": "咕噜肉" }, "description": { "en": "Crisp pork, pineapple, tangy glaze", "zh": "酥脆肉，菠萝，酸甜汁" }, "price": "30" },
+        { "name": { "en": "Steamed Jasmine Egg & Rice", "zh": "茉莉蛋饭" }, "description": { "en": "Jasmine rice, soft egg custard, silky broth", "zh": "茉莉香米，软蛋，清汤" }, "price": "22" },
+        { "name": { "en": "Kung Pao Chicken", "zh": "宫保鸡丁" }, "description": { "en": "Diced chicken, peanut, dried chili, Sichuan pepper", "zh": "鸡丁，花生，干辣椒，花椒" }, "price": "29" },
+        { "name": { "en": "Buddha's Delight", "zh": "素菜羹" }, "description": { "en": "Seasonal garden vegetables, tofu, light broth", "zh": "时令蔬菜，豆腐，清汤" }, "price": "24" }
+      ]
+    },
+    {
+      "id": "wine",
+      "label": { "en": "Wine", "zh": "酒单" },
+      "kicker": { "en": "Sake · Pairing · Cellar", "zh": "清酒 · 佳酿 · 配餐" },
+      "note": { "en": "A curated cellar. Ask your server for a pairing with any dish.", "zh": "精选酒窖；任一菜品皆可配餐。" },
+      "items": [
+        { "name": { "en": "Junmai Ginjo Sake", "zh": "纯米吟酿清酒" }, "description": { "en": "Crisp, floral, chilled", "zh": "清爽花香，冷饮" }, "price": "24" },
+        { "name": { "en": "Tuo Tai Shaohsing", "zh": "花雕绍兴" }, "description": { "en": "Aged fortified rice wine, warm", "zh": "陈酿黄酒，温饮" }, "price": "18" },
+        { "name": { "en": "Champagne Brut", "zh": "香槟" }, "description": { "en": "Fine bubbles, toast for two", "zh": "细腻气泡，双人" }, "price": "110" },
+        { "name": { "en": "House Red — Cabernet", "zh": "红酒" }, "description": { "en": "Full-bodied, dark fruit, oak", "zh": "浓郁暗果，橡木" }, "price": "16" },
+        { "name": { "en": "Rosé, Dry", "zh": "桃红酒" }, "description": { "en": "Chilled, with siu mai", "zh": "冷饮，配烧卖" }, "price": "15" },
+        { "name": { "en": "Jasmine Green Tea", "zh": "茉莉绿茶" }, "description": { "en": "House pot, refills included", "zh": "壶茶，免费续" }, "price": "6" }
+      ]
+    },
+    {
+      "id": "dessert",
+      "label": { "en": "Dessert", "zh": "甜品" },
+      "kicker": { "en": "After Dinner", "zh": "饭后" },
+      "note": { "en": "Sweet, in moderation. And the tea tray that follows.", "zh": "淡甜收尾，随后奉茶。" },
+      "items": [
+        { "name": { "en": "Mango Pomelo Sago", "zh": "杨枝甘露" }, "description": { "en": "Mango, pomelo, coconut milk, sago", "zh": "芒果，柚子，椰奶，西米" }, "price": "16" },
+        { "name": { "en": "Black Sesame Soup", "zh": "黑芝麻糊" }, "description": { "en": "Toasted sesame, silky, ginger", "zh": "烘芝麻，细腻，姜丝" }, "price": "14" },
+        { "name": { "en": "Egg Tart", "zh": "葡式蛋挞" }, "description": { "en": "Flaky pastry, custard, torched", "zh": "酥皮，蛋黄酱，焦糖" }, "price": "13" },
+        { "name": { "en": "Sesame Balls", "zh": "芝麻球" }, "description": { "en": "Crisp shell, sweet paste, sesame", "zh": "脆壳，豆沙，芝麻" }, "price": "12" },
+        { "name": { "en": "Matcha Panna Cotta", "zh": "抹茶奶冻" }, "description": { "en": "Ceremonial matcha, set cream", "zh": "仪式抹茶，奶冻" }, "price": "15" },
+        { "name": { "en": "Sweet Tea Tray", "zh": "甜品茶点" }, "description": { "en": "Bird's nest soup, red date, lotus", "zh": "燕窝羹，红枣，莲子" }, "price": "18" }
+      ]
+    }
+  ]
+}
