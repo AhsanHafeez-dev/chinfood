@@ -99,6 +99,13 @@ body {
   min-height: 100svh;
 }
 
+/* keep content clear of the sticky mobile reserve bar */
+@media (max-width: 639px) {
+  body {
+    padding-bottom: 3.75rem;
+  }
+}
+
 ::selection {
   background: var(--lacquer);
   color: #f4f0e8;
